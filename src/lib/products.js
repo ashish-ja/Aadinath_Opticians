@@ -16,8 +16,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Top Rated",
     featured: true,
     images: [
-      "/frames/Unisex/Unisex/metal/u002.jpeg",
-      "/frames/Unisex/Unisex/metal/u002b.jpeg",
+      "/frames/Unisex/metal/u002.jpeg",
+      "/frames/Unisex/metal/u002b.jpeg",
     ],
   },
   {
@@ -30,8 +30,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: true,
     images: [
-      "/frames/Unisex/Unisex/metal/umt001.jpeg",
-      "/frames/Unisex/Unisex/metal/umt001b.jpeg",
+      "/frames/Unisex/metal/umt001.jpeg",
+      "/frames/Unisex/metal/umt001b.jpeg",
     ],
   },
   {
@@ -44,8 +44,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt003.jpeg",
-      "/frames/Unisex/Unisex/metal/umt003b.jpeg",
+      "/frames/Unisex/metal/umt003.jpeg",
+      "/frames/Unisex/metal/umt003b.jpeg",
     ],
   },
   {
@@ -58,8 +58,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt004.jpg",
-      "/frames/Unisex/Unisex/metal/umt004s.jpg",
+      "/frames/Unisex/metal/umt004.jpg",
+      "/frames/Unisex/metal/umt004s.jpg",
     ],
   },
   {
@@ -72,8 +72,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt005.jpeg",
-      "/frames/Unisex/Unisex/metal/umt005b.jpeg",
+      "/frames/Unisex/metal/umt005.jpeg",
+      "/frames/Unisex/metal/umt005b.jpeg",
     ],
   },
   {
@@ -86,8 +86,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt006.jpeg",
-      "/frames/Unisex/Unisex/metal/umt006b.jpeg",
+      "/frames/Unisex/metal/umt006.jpeg",
+      "/frames/Unisex/metal/umt006b.jpeg",
     ],
   },
   {
@@ -100,10 +100,10 @@ const UNISEX_METAL_FRAMES = [
     badge: "Bestseller",
     featured: true,
     images: [
-      "/frames/Unisex/Unisex/metal/umt007.jpeg",
-      "/frames/Unisex/Unisex/metal/umt007b.jpeg",
-      "/frames/Unisex/Unisex/metal/umt007f.jpeg",
-      "/frames/Unisex/Unisex/metal/umt007fb.jpeg",
+      "/frames/Unisex/metal/umt007.jpeg",
+      "/frames/Unisex/metal/umt007b.jpeg",
+      "/frames/Unisex/metal/umt007f.jpeg",
+      "/frames/Unisex/metal/umt007fb.jpeg",
     ],
   },
   {
@@ -116,8 +116,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt008.jpeg",
-      "/frames/Unisex/Unisex/metal/umt008b.jpeg",
+      "/frames/Unisex/metal/umt008.jpeg",
+      "/frames/Unisex/metal/umt008b.jpeg",
     ],
   },
   {
@@ -130,8 +130,8 @@ const UNISEX_METAL_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/metal/umt009.jpeg",
-      "/frames/Unisex/Unisex/metal/umt009b.jpeg",
+      "/frames/Unisex/metal/umt009.jpeg",
+      "/frames/Unisex/metal/umt009b.jpeg",
     ],
   },
   {
@@ -143,7 +143,7 @@ const UNISEX_METAL_FRAMES = [
     compareAtPrice: 1999,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/metal/umt010.jpg"],
+    images: ["/frames/Unisex/metal/umt010.jpg"],
   },
   {
     id: "prod_umt011",
@@ -154,7 +154,7 @@ const UNISEX_METAL_FRAMES = [
     compareAtPrice: 2049,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/metal/umt011.jpg"],
+    images: ["/frames/Unisex/metal/umt011.jpg"],
   },
   {
     id: "prod_umt012",
@@ -165,7 +165,7 @@ const UNISEX_METAL_FRAMES = [
     compareAtPrice: 2199,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/metal/umt012.jpeg"],
+    images: ["/frames/Unisex/metal/umt012.jpeg"],
   },
   {
     id: "prod_umt013",
@@ -176,7 +176,7 @@ const UNISEX_METAL_FRAMES = [
     compareAtPrice: 2299,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/metal/umt013.jpeg"],
+    images: ["/frames/Unisex/metal/umt013.jpeg"],
   },
   {
     id: "prod_umt014",
@@ -187,7 +187,7 @@ const UNISEX_METAL_FRAMES = [
     compareAtPrice: 2349,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/metal/umt014.jpeg"],
+    images: ["/frames/Unisex/metal/umt014.jpeg"],
   },
 ].map((item) => ({
   ...item,
@@ -223,7 +223,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1599,
     badge: "Student Favorite",
     featured: true,
-    images: ["/frames/Unisex/Unisex/plastic/upl001.jpg"],
+    images: ["/frames/Unisex/plastic/upl001.jpg"],
   },
   {
     id: "prod_upl002",
@@ -234,7 +234,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1649,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl002.jpg"],
+    images: ["/frames/Unisex/plastic/upl002.jpg"],
   },
   {
     id: "prod_upl003",
@@ -246,9 +246,9 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: true,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl003.jpg",
-      "/frames/Unisex/Unisex/plastic/upl003b.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl003f.jpeg",
+      "/frames/Unisex/plastic/upl003.jpg",
+      "/frames/Unisex/plastic/upl003b.jpeg",
+      "/frames/Unisex/plastic/upl003f.jpeg",
     ],
   },
   {
@@ -260,7 +260,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1599,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl004.jpg"],
+    images: ["/frames/Unisex/plastic/upl004.jpg"],
   },
   {
     id: "prod_upl005",
@@ -272,8 +272,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl005.jpg",
-      "/frames/Unisex/Unisex/plastic/upl005b.jpg",
+      "/frames/Unisex/plastic/upl005.jpg",
+      "/frames/Unisex/plastic/upl005b.jpg",
     ],
   },
   {
@@ -286,10 +286,10 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Popular",
     featured: true,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl006.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl006b.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl006f.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl006ff.jpeg",
+      "/frames/Unisex/plastic/upl006.jpeg",
+      "/frames/Unisex/plastic/upl006b.jpeg",
+      "/frames/Unisex/plastic/upl006f.jpeg",
+      "/frames/Unisex/plastic/upl006ff.jpeg",
     ],
   },
   {
@@ -302,8 +302,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl007.jpg",
-      "/frames/Unisex/Unisex/plastic/upl007b.jpg",
+      "/frames/Unisex/plastic/upl007.jpg",
+      "/frames/Unisex/plastic/upl007b.jpg",
     ],
   },
   {
@@ -315,7 +315,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1699,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl008.jpg"],
+    images: ["/frames/Unisex/plastic/upl008.jpg"],
   },
   {
     id: "prod_upl009",
@@ -326,7 +326,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1649,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl009.jpg"],
+    images: ["/frames/Unisex/plastic/upl009.jpg"],
   },
   {
     id: "prod_upl010",
@@ -338,8 +338,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl10.jpg",
-      "/frames/Unisex/Unisex/plastic/upl10s.jpg",
+      "/frames/Unisex/plastic/upl10.jpg",
+      "/frames/Unisex/plastic/upl10s.jpg",
     ],
   },
   {
@@ -352,8 +352,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl011.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl011b.jpeg",
+      "/frames/Unisex/plastic/upl011.jpeg",
+      "/frames/Unisex/plastic/upl011b.jpeg",
     ],
   },
   {
@@ -366,8 +366,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl012.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl012b.jpeg",
+      "/frames/Unisex/plastic/upl012.jpeg",
+      "/frames/Unisex/plastic/upl012b.jpeg",
     ],
   },
   {
@@ -380,8 +380,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl013.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl013b.jpeg",
+      "/frames/Unisex/plastic/upl013.jpeg",
+      "/frames/Unisex/plastic/upl013b.jpeg",
     ],
   },
   {
@@ -394,8 +394,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl014.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl014b.jpeg",
+      "/frames/Unisex/plastic/upl014.jpeg",
+      "/frames/Unisex/plastic/upl014b.jpeg",
     ],
   },
   {
@@ -408,8 +408,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl015.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl015b.jpeg",
+      "/frames/Unisex/plastic/upl015.jpeg",
+      "/frames/Unisex/plastic/upl015b.jpeg",
     ],
   },
   {
@@ -422,8 +422,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl016.jpeg",
-      "/frames/Unisex/Unisex/plastic/upl016b.jpeg",
+      "/frames/Unisex/plastic/upl016.jpeg",
+      "/frames/Unisex/plastic/upl016b.jpeg",
     ],
   },
   {
@@ -436,8 +436,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl017.jpg",
-      "/frames/Unisex/Unisex/plastic/upl017b.jpg",
+      "/frames/Unisex/plastic/upl017.jpg",
+      "/frames/Unisex/plastic/upl017b.jpg",
     ],
   },
   {
@@ -449,7 +449,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1599,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl018.jpg"],
+    images: ["/frames/Unisex/plastic/upl018.jpg"],
   },
   {
     id: "prod_upl019",
@@ -460,7 +460,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1649,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl019.jpg"],
+    images: ["/frames/Unisex/plastic/upl019.jpg"],
   },
   {
     id: "prod_upl020",
@@ -472,8 +472,8 @@ const UNISEX_PLASTIC_FRAMES = [
     badge: "Unisex",
     featured: false,
     images: [
-      "/frames/Unisex/Unisex/plastic/upl020.jpg",
-      "/frames/Unisex/Unisex/plastic/upl20b.jpg",
+      "/frames/Unisex/plastic/upl020.jpg",
+      "/frames/Unisex/plastic/upl20b.jpg",
     ],
   },
   {
@@ -485,7 +485,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1649,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl021.jpg"],
+    images: ["/frames/Unisex/plastic/upl021.jpg"],
   },
   {
     id: "prod_upl022",
@@ -496,7 +496,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1699,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl022.jpg"],
+    images: ["/frames/Unisex/plastic/upl022.jpg"],
   },
   {
     id: "prod_upl023",
@@ -507,7 +507,7 @@ const UNISEX_PLASTIC_FRAMES = [
     compareAtPrice: 1699,
     badge: "Unisex",
     featured: false,
-    images: ["/frames/Unisex/Unisex/plastic/upl023.jpg"],
+    images: ["/frames/Unisex/plastic/upl023.jpg"],
   },
 ].map((item) => ({
   ...item,
@@ -556,7 +556,7 @@ const UNISEX_RIMLESS_FRAMES = [
       "Engineered for weightless all-day wear with high-strength rimless mounts. Ideal for formal office wear and clean prescription styling.",
     optionsLabel: "Lens Option",
     options: ["Frame Only", "Blue-Cut Polycarbonate", "Anti-Glare Power Lens"],
-    images: ["/frames/Unisex/Unisex/rimless/url001.jpeg"],
+    images: ["/frames/Unisex/rimless/url001.jpeg"],
     specs: [
       { label: "For", value: "Unisex (Men & Women)" },
       { label: "Frame Shape", value: "Rectangle" },
